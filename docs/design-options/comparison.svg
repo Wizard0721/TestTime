@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1840" viewBox="0 0 1200 1840" role="img" aria-labelledby="title desc">
+<title id="title">三个浮窗视觉方案对照</title>
+<desc id="desc">A 系统灰白、B 浅蓝灰、C 暖白灰。仅为 SVG 设计稿。</desc>
+<rect x="0" y="0" width="1200" height="1840" rx="0" fill="#E9EBEF" stroke="none" stroke-width="1"/>
+<text x="52" y="65" font-family="Microsoft YaHei UI, sans-serif" font-size="36" font-weight="600" fill="#252B34" text-anchor="start">浮窗细节方案</text>
+<text x="52" y="103" font-family="Microsoft YaHei UI, sans-serif" font-size="22" font-weight="400" fill="#626A75" text-anchor="start">相同布局 · 相同内容 · 对比字体、配色和形状</text>
+<text x="52" y="158" font-family="Microsoft YaHei UI, sans-serif" font-size="29" font-weight="600" fill="#252B34" text-anchor="start">A  系统灰白</text>
+<text x="52" y="192" font-family="Microsoft YaHei UI, sans-serif" font-size="20" font-weight="400" fill="#626A75" text-anchor="start">清楚、规整，接近 Windows 工具的观感。</text>
+<g transform="translate(52,216) scale(2)"><g font-family="Microsoft YaHei UI, sans-serif">
+<rect x="0.5" y="0.5" width="373" height="213" rx="16" fill="#FAFBFC" stroke="#DDE1E7" stroke-width="1"/>
+<text x="13" y="25" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="600" fill="#272C34" text-anchor="start">考试倒计时</text>
+<text x="298" y="24" font-family="Microsoft YaHei UI, sans-serif" font-size="10.5" font-weight="400" fill="#626A75" text-anchor="end">12.27 周日</text>
+<rect x="308" y="8" width="24" height="24" rx="6" fill="#EFF1F4" stroke="none" stroke-width="1"/>
+<rect x="336" y="8" width="24" height="24" rx="6" fill="#EFF1F4" stroke="none" stroke-width="1"/>
+<g fill="none" stroke="#626A75" stroke-width="1.2" stroke-linejoin="round"><polygon points="320.000,14.300 321.418,14.479 321.391,15.720 322.976,16.625 324.031,15.969 324.906,17.098 324.010,17.957 324.491,19.717 325.700,20.000 325.521,21.418 324.280,21.391 323.375,22.976 324.031,24.031 322.902,24.906 322.043,24.010 320.283,24.491 320.000,25.700 318.582,25.521 318.609,24.280 317.024,23.375 315.969,24.031 315.094,22.902 315.990,22.043 315.509,20.283 314.300,20.000 314.479,18.582 315.720,18.609 316.625,17.024 315.969,15.969 317.098,15.094 317.957,15.990 319.717,15.509"/><circle cx="320" cy="20" r="1.85"/></g>
+<path d="M343.5 20.5h9" stroke="#626A75" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="12" y="42" width="160" height="160" rx="12" fill="#F0F2F5" stroke="none" stroke-width="1"/>
+<text x="92" y="77" font-family="Microsoft YaHei UI, sans-serif" font-size="20" font-weight="600" fill="#272C34" text-anchor="middle">商法</text>
+<text x="88" y="142" font-family="Segoe UI, sans-serif" font-size="56" font-weight="300" fill="#272C34" text-anchor="middle">8</text>
+<text x="111" y="139" font-family="Microsoft YaHei UI, sans-serif" font-size="10.5" font-weight="400" fill="#626A75" text-anchor="start">天</text>
+<text x="92" y="174" font-family="Microsoft YaHei UI, sans-serif" font-size="10.5" font-weight="400" fill="#626A75" text-anchor="middle">01.04  周一</text>
+<text x="92" y="189" font-family="Microsoft YaHei UI, sans-serif" font-size="10" font-weight="400" fill="#626A75" text-anchor="middle">第 5–7 节</text>
+<text x="187" y="52" font-family="Microsoft YaHei UI, sans-serif" font-size="10.5" font-weight="400" fill="#626A75" text-anchor="start">后续</text>
+<text x="360" y="52" font-family="Microsoft YaHei UI, sans-serif" font-size="10.5" font-weight="400" fill="#626A75" text-anchor="end">8 门</text>
+<text x="187" y="71" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">营销原理</text>
+<text x="360" y="71" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">10 天</text>
+<text x="187" y="89" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">马原</text>
+<text x="360" y="89" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">11 天</text>
+<text x="187" y="107" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">概率统计</text>
+<text x="360" y="107" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">12 天</text>
+<text x="187" y="125" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">组织行为</text>
+<text x="360" y="125" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">13 天</text>
+<text x="187" y="143" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">社会学</text>
+<text x="360" y="143" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">15 天</text>
+<text x="187" y="161" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">Python 基础</text>
+<text x="360" y="161" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">16 天</text>
+<text x="187" y="179" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">财务管理</text>
+<text x="360" y="179" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">17 天</text>
+<text x="187" y="197" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">中级财会</text>
+<text x="360" y="197" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">19 天</text>
+</g></g>
+<text x="846" y="261" font-family="Microsoft YaHei UI, sans-serif" font-size="21" font-weight="600" fill="#626A75" text-anchor="start">字体与形状</text>
+<text x="846" y="304" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#39414D" text-anchor="start">微软雅黑 UI</text>
+<text x="846" y="339" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#39414D" text-anchor="start">Segoe UI Light</text>
+<text x="846" y="374" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#39414D" text-anchor="start">外框 16 / 方块 12</text>
+<text x="846" y="409" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#39414D" text-anchor="start">独立圆角按钮</text>
+<rect x="846" y="479" width="48" height="36" rx="5" fill="#FAFBFC" stroke="#D5D9DF" stroke-width="1"/>
+<rect x="908" y="479" width="48" height="36" rx="5" fill="#F0F2F5" stroke="#D5D9DF" stroke-width="1"/>
+<rect x="970" y="479" width="48" height="36" rx="5" fill="#272C34" stroke="none" stroke-width="1"/>
+<rect x="1032" y="479" width="48" height="36" rx="5" fill="#626A75" stroke="none" stroke-width="1"/>
+<text x="846" y="546" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#626A75" text-anchor="start">窗口 374 × 214</text>
+<text x="846" y="577" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#626A75" text-anchor="start">左侧方块 160 × 160</text>
+<text x="52" y="710" font-family="Microsoft YaHei UI, sans-serif" font-size="29" font-weight="600" fill="#252B34" text-anchor="start">B  浅蓝灰</text>
+<text x="52" y="744" font-family="Microsoft YaHei UI, sans-serif" font-size="20" font-weight="400" fill="#626A75" text-anchor="start">延续目前的颜色，轮廓更柔和、数字更舒展。</text>
+<g transform="translate(52,768) scale(2)"><g font-family="Noto Sans SC, sans-serif">
+<rect x="0.5" y="0.5" width="373" height="213" rx="20" fill="#F8FAFD" stroke="#DDE5EF" stroke-width="1"/>
+<text x="13" y="25" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="600" fill="#29394D" text-anchor="start">考试倒计时</text>
+<text x="298" y="24" font-family="Noto Sans SC, sans-serif" font-size="10.5" font-weight="400" fill="#5D6E82" text-anchor="end">12.27 周日</text>
+<rect x="308" y="8" width="52" height="24" rx="8" fill="#EAF0F7" stroke="none" stroke-width="1"/>
+<path d="M334 14V26" stroke="#DDE5EF" stroke-width="1"/>
+<g fill="none" stroke="#5D6E82" stroke-width="1.2" stroke-linejoin="round"><polygon points="320.000,14.300 321.418,14.479 321.391,15.720 322.976,16.625 324.031,15.969 324.906,17.098 324.010,17.957 324.491,19.717 325.700,20.000 325.521,21.418 324.280,21.391 323.375,22.976 324.031,24.031 322.902,24.906 322.043,24.010 320.283,24.491 320.000,25.700 318.582,25.521 318.609,24.280 317.024,23.375 315.969,24.031 315.094,22.902 315.990,22.043 315.509,20.283 314.300,20.000 314.479,18.582 315.720,18.609 316.625,17.024 315.969,15.969 317.098,15.094 317.957,15.990 319.717,15.509"/><circle cx="320" cy="20" r="1.85"/></g>
+<path d="M343.5 20.5h9" stroke="#5D6E82" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="12" y="42" width="160" height="160" rx="18" fill="#EAF0F7" stroke="none" stroke-width="1"/>
+<text x="92" y="77" font-family="Noto Sans SC, sans-serif" font-size="20" font-weight="500" fill="#29394D" text-anchor="middle">商法</text>
+<text x="88" y="142" font-family="Segoe UI, sans-serif" font-size="58" font-weight="400" fill="#29394D" text-anchor="middle">8</text>
+<text x="111" y="139" font-family="Noto Sans SC, sans-serif" font-size="10.5" font-weight="400" fill="#5D6E82" text-anchor="start">天</text>
+<text x="92" y="174" font-family="Noto Sans SC, sans-serif" font-size="10.5" font-weight="400" fill="#5D6E82" text-anchor="middle">01.04  周一</text>
+<text x="92" y="189" font-family="Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#5D6E82" text-anchor="middle">第 5–7 节</text>
+<text x="187" y="52" font-family="Noto Sans SC, sans-serif" font-size="10.5" font-weight="400" fill="#5D6E82" text-anchor="start">后续</text>
+<text x="360" y="52" font-family="Noto Sans SC, sans-serif" font-size="10.5" font-weight="400" fill="#5D6E82" text-anchor="end">8 门</text>
+<text x="187" y="71" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#29394D" text-anchor="start">营销原理</text>
+<text x="360" y="71" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#5D6E82" text-anchor="end">10 天</text>
+<text x="187" y="89" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#29394D" text-anchor="start">马原</text>
+<text x="360" y="89" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#5D6E82" text-anchor="end">11 天</text>
+<text x="187" y="107" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#29394D" text-anchor="start">概率统计</text>
+<text x="360" y="107" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#5D6E82" text-anchor="end">12 天</text>
+<text x="187" y="125" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#29394D" text-anchor="start">组织行为</text>
+<text x="360" y="125" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#5D6E82" text-anchor="end">13 天</text>
+<text x="187" y="143" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#29394D" text-anchor="start">社会学</text>
+<text x="360" y="143" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#5D6E82" text-anchor="end">15 天</text>
+<text x="187" y="161" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#29394D" text-anchor="start">Python 基础</text>
+<text x="360" y="161" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#5D6E82" text-anchor="end">16 天</text>
+<text x="187" y="179" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#29394D" text-anchor="start">财务管理</text>
+<text x="360" y="179" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#5D6E82" text-anchor="end">17 天</text>
+<text x="187" y="197" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#29394D" text-anchor="start">中级财会</text>
+<text x="360" y="197" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#5D6E82" text-anchor="end">19 天</text>
+</g></g>
+<text x="846" y="813" font-family="Microsoft YaHei UI, sans-serif" font-size="21" font-weight="600" fill="#626A75" text-anchor="start">字体与形状</text>
+<text x="846" y="856" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#39414D" text-anchor="start">Noto Sans SC</text>
+<text x="846" y="891" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#39414D" text-anchor="start">Segoe UI Regular</text>
+<text x="846" y="926" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#39414D" text-anchor="start">外框 20 / 方块 18</text>
+<text x="846" y="961" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#39414D" text-anchor="start">合并式工具按钮</text>
+<rect x="846" y="1031" width="48" height="36" rx="5" fill="#F8FAFD" stroke="#D5D9DF" stroke-width="1"/>
+<rect x="908" y="1031" width="48" height="36" rx="5" fill="#EAF0F7" stroke="#D5D9DF" stroke-width="1"/>
+<rect x="970" y="1031" width="48" height="36" rx="5" fill="#29394D" stroke="none" stroke-width="1"/>
+<rect x="1032" y="1031" width="48" height="36" rx="5" fill="#5D6E82" stroke="none" stroke-width="1"/>
+<text x="846" y="1098" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#626A75" text-anchor="start">窗口 374 × 214</text>
+<text x="846" y="1129" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#626A75" text-anchor="start">左侧方块 160 × 160</text>
+<text x="52" y="1262" font-family="Microsoft YaHei UI, sans-serif" font-size="29" font-weight="600" fill="#252B34" text-anchor="start">C  暖白灰</text>
+<text x="52" y="1296" font-family="Microsoft YaHei UI, sans-serif" font-size="20" font-weight="400" fill="#626A75" text-anchor="start">色温稍暖，字重更实，边界更利落。</text>
+<g transform="translate(52,1320) scale(2)"><g font-family="Noto Sans SC, sans-serif">
+<rect x="0.5" y="0.5" width="373" height="213" rx="12" fill="#FCFAF6" stroke="#DED8CC" stroke-width="1"/>
+<text x="13" y="25" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="600" fill="#37352F" text-anchor="start">考试倒计时</text>
+<text x="298" y="24" font-family="Noto Sans SC, sans-serif" font-size="10.5" font-weight="400" fill="#6B655B" text-anchor="end">12.27 周日</text>
+<g fill="none" stroke="#6B655B" stroke-width="1.2" stroke-linejoin="round"><polygon points="320.000,14.300 321.418,14.479 321.391,15.720 322.976,16.625 324.031,15.969 324.906,17.098 324.010,17.957 324.491,19.717 325.700,20.000 325.521,21.418 324.280,21.391 323.375,22.976 324.031,24.031 322.902,24.906 322.043,24.010 320.283,24.491 320.000,25.700 318.582,25.521 318.609,24.280 317.024,23.375 315.969,24.031 315.094,22.902 315.990,22.043 315.509,20.283 314.300,20.000 314.479,18.582 315.720,18.609 316.625,17.024 315.969,15.969 317.098,15.094 317.957,15.990 319.717,15.509"/><circle cx="320" cy="20" r="1.85"/></g>
+<path d="M343.5 20.5h9" stroke="#6B655B" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="12.5" y="42.5" width="159" height="159" rx="8" fill="#F0ECE3" stroke="#DED8CC" stroke-width="1"/>
+<text x="92" y="77" font-family="Noto Sans SC, sans-serif" font-size="20" font-weight="500" fill="#37352F" text-anchor="middle">商法</text>
+<text x="88" y="142" font-family="Segoe UI, sans-serif" font-size="54" font-weight="400" fill="#37352F" text-anchor="middle">8</text>
+<text x="111" y="139" font-family="Noto Sans SC, sans-serif" font-size="10.5" font-weight="400" fill="#6B655B" text-anchor="start">天</text>
+<text x="92" y="174" font-family="Noto Sans SC, sans-serif" font-size="10.5" font-weight="400" fill="#6B655B" text-anchor="middle">01.04  周一</text>
+<text x="92" y="189" font-family="Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#6B655B" text-anchor="middle">第 5–7 节</text>
+<text x="187" y="52" font-family="Noto Sans SC, sans-serif" font-size="10.5" font-weight="400" fill="#6B655B" text-anchor="start">后续</text>
+<text x="360" y="52" font-family="Noto Sans SC, sans-serif" font-size="10.5" font-weight="400" fill="#6B655B" text-anchor="end">8 门</text>
+<path d="M187 58.5H360" stroke="#DED8CC" stroke-width=".7"/>
+<text x="187" y="71" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#37352F" text-anchor="start">营销原理</text>
+<text x="360" y="71" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#6B655B" text-anchor="end">10 天</text>
+<text x="187" y="89" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#37352F" text-anchor="start">马原</text>
+<text x="360" y="89" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#6B655B" text-anchor="end">11 天</text>
+<text x="187" y="107" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#37352F" text-anchor="start">概率统计</text>
+<text x="360" y="107" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#6B655B" text-anchor="end">12 天</text>
+<text x="187" y="125" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#37352F" text-anchor="start">组织行为</text>
+<text x="360" y="125" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#6B655B" text-anchor="end">13 天</text>
+<text x="187" y="143" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#37352F" text-anchor="start">社会学</text>
+<text x="360" y="143" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#6B655B" text-anchor="end">15 天</text>
+<text x="187" y="161" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#37352F" text-anchor="start">Python 基础</text>
+<text x="360" y="161" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#6B655B" text-anchor="end">16 天</text>
+<text x="187" y="179" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#37352F" text-anchor="start">财务管理</text>
+<text x="360" y="179" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#6B655B" text-anchor="end">17 天</text>
+<text x="187" y="197" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#37352F" text-anchor="start">中级财会</text>
+<text x="360" y="197" font-family="Noto Sans SC, sans-serif" font-size="11.5" font-weight="400" fill="#6B655B" text-anchor="end">19 天</text>
+</g></g>
+<text x="846" y="1365" font-family="Microsoft YaHei UI, sans-serif" font-size="21" font-weight="600" fill="#626A75" text-anchor="start">字体与形状</text>
+<text x="846" y="1408" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#39414D" text-anchor="start">Noto Sans SC</text>
+<text x="846" y="1443" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#39414D" text-anchor="start">Segoe UI Regular</text>
+<text x="846" y="1478" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#39414D" text-anchor="start">外框 12 / 方块 8</text>
+<text x="846" y="1513" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#39414D" text-anchor="start">细边线、无底色图标</text>
+<rect x="846" y="1583" width="48" height="36" rx="5" fill="#FCFAF6" stroke="#D5D9DF" stroke-width="1"/>
+<rect x="908" y="1583" width="48" height="36" rx="5" fill="#F0ECE3" stroke="#D5D9DF" stroke-width="1"/>
+<rect x="970" y="1583" width="48" height="36" rx="5" fill="#37352F" stroke="none" stroke-width="1"/>
+<rect x="1032" y="1583" width="48" height="36" rx="5" fill="#6B655B" stroke="none" stroke-width="1"/>
+<text x="846" y="1650" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#626A75" text-anchor="start">窗口 374 × 214</text>
+<text x="846" y="1681" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="400" fill="#626A75" text-anchor="start">左侧方块 160 × 160</text>
+<text x="52" y="1814" font-family="Microsoft YaHei UI, sans-serif" font-size="18" font-weight="400" fill="#626A75" text-anchor="start">静态设计稿 · 示例日期 2026-12-27 · 此图按 2 倍展示浮窗 · 软件保持原样</text>
+</svg>

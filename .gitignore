@@ -1,0 +1,17 @@
+# Local build caches; the final executable in dist is tracked.
+**/bin/
+**/obj/
+.vs/
+.vscode/
+*.user
+*.suo
+__pycache__/
+*.pyc
+
+# Reproducible test fixtures and local preview dependencies.
+artifacts/verification-data/
+artifacts/smoke-data/
+artifacts/svg-renderer/
+
+# Download bundles are distributed as GitHub Release assets.
+dist/*.zip

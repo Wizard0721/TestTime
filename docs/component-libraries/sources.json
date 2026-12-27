@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-27",
+  "purpose": "Official WPF component library reference images. No library installed.",
+  "images": [
+    {
+      "file": "wpf-ui.png",
+      "official_page": "https://github.com/lepoco/wpfui",
+      "source_url": "https://user-images.githubusercontent.com/13592821/166259110-0fb98120-fe34-4e6d-ab92-9f72ad7113c3.png",
+      "dimensions": [
+        1521,
+        844
+      ],
+      "status": "ok",
+      "bytes": 617148
+    },
+    {
+      "file": "inkore.png",
+      "official_page": "https://github.com/iNKORE-NET/UI.WPF.Modern",
+      "source_url": "https://github.com/iNKORE-NET/UI.WPF.Modern/blob/main/assets/images/banners/UI.WPF.Modern_Main_1280w.png",
+      "dimensions": [
+        1280,
+        640
+      ],
+      "status": "ok",
+      "bytes": 165701
+    }
+  ],
+  "reviewed_source_files": [
+    "https://github.com/lepoco/wpfui/blob/main/src/Wpf.Ui/Controls/Card/Card.xaml",
+    "https://github.com/lepoco/wpfui/blob/main/src/Wpf.Ui/Controls/Button/Button.xaml"
+  ]
+}

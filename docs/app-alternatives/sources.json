@@ -1,0 +1,133 @@
+{
+  "retrieved_local_date": "2026-12-27",
+  "note": "Official published UI images; not installed or runtime tested. Original images retained.",
+  "images": [
+    {
+      "file": "widgethub-overview.jpg",
+      "official_page": "https://github.com/widget-js/widgets",
+      "source_url": "https://github.com/widget-js/widgets/blob/master/screenshot/screenshot.jpg",
+      "dimensions": [
+        2000,
+        1128
+      ],
+      "bytes": 219650,
+      "status": "ok"
+    },
+    {
+      "file": "widgethub-countdown.png",
+      "official_page": "https://github.com/widget-js/widgets",
+      "source_url": "https://github.com/widget-js/widgets/blob/master/screenshot/widget_countdown.png",
+      "dimensions": [
+        233,
+        238
+      ],
+      "bytes": 11999,
+      "status": "ok"
+    },
+    {
+      "file": "todo-desktop.png",
+      "official_page": "https://github.com/alanfloyd-dev/desktop-todo-widget",
+      "source_url": "https://github.com/alanfloyd-dev/desktop-todo-widget/blob/main/docs/assets/desktop-mode.png",
+      "dimensions": [
+        650,
+        896
+      ],
+      "bytes": 767168,
+      "status": "ok"
+    },
+    {
+      "file": "todo-floating.png",
+      "official_page": "https://github.com/alanfloyd-dev/desktop-todo-widget",
+      "source_url": "https://github.com/alanfloyd-dev/desktop-todo-widget/blob/main/docs/assets/floating-mode.png",
+      "dimensions": [
+        724,
+        981
+      ],
+      "bytes": 583603,
+      "status": "ok"
+    },
+    {
+      "file": "desktopclock.png",
+      "official_page": "https://github.com/danielchalmers/DesktopClock",
+      "source_url": "https://github.com/user-attachments/assets/e22f5a81-3041-4000-b2d3-e085b01a2c1b",
+      "dimensions": [
+        1310,
+        770
+      ],
+      "bytes": 97298,
+      "status": "ok"
+    },
+    {
+      "file": "desktopcal.jpg",
+      "official_page": "https://www.desktopcal.com/chs/",
+      "source_url": "https://www.desktopcal.com/images/default/first_look_bid_chs2.jpg",
+      "dimensions": [
+        996,
+        723
+      ],
+      "bytes": 56710,
+      "status": "ok"
+    },
+    {
+      "file": "jingyeqian-calendar.png",
+      "official_page": "https://www.jingyeqian.com/",
+      "source_url": "https://images.jingyeqian.com/newindex/feature-calendar-01.png",
+      "dimensions": [
+        780,
+        520
+      ],
+      "bytes": 200200,
+      "status": "ok"
+    },
+    {
+      "file": "jingyeqian-tasks.png",
+      "official_page": "https://www.jingyeqian.com/",
+      "source_url": "https://images.jingyeqian.com/newindex/feature-remind-01.png",
+      "dimensions": [
+        780,
+        520
+      ],
+      "bytes": 127840,
+      "status": "ok"
+    },
+    {
+      "file": "dida-widgets.jpg",
+      "official_page": "https://dida365.com/about/windows",
+      "source_url": "https://cncdn.dida365.com/sites/res/desktop/dida/windows/features/desktop-widget.jpg",
+      "dimensions": [
+        2349,
+        1800
+      ],
+      "status": "ok",
+      "bytes": 140147
+    },
+    {
+      "file": "dida-sticky-notes.jpg",
+      "official_page": "https://dida365.com/about/windows",
+      "source_url": "https://cncdn.dida365.com/sites/res/desktop/dida/windows/features/sticky-notes.jpg",
+      "dimensions": [
+        2349,
+        1800
+      ],
+      "status": "ok",
+      "bytes": 108211
+    },
+    {
+      "file": "dida-overview.png",
+      "official_page": "https://dida365.com/about/windows",
+      "source_url": "https://cncdn.dida365.com/sites/res/desktop/dida/windows/preview.png",
+      "dimensions": [
+        3621,
+        2136
+      ],
+      "status": "ok",
+      "bytes": 359107
+    }
+  ],
+  "derived_images": [
+    {
+      "file": "ui-comparison.jpg",
+      "description": "Six-product contact sheet using official screenshots; captions added, images scaled without changing UI; Widget Hub crops from overview [1615,18,1999,506]; DIDA crop [90,325,2260,1460]."
+    }
+  ]
+}

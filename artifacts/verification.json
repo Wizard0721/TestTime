@@ -1,0 +1,159 @@
+{
+  "verifiedAt": "2026-12-27T13:20:51.8455683+08:00",
+  "fixtureToday": "2026-12-27",
+  "total": 30,
+  "passed": 30,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "\u56FE\u7247\u5F55\u5165 10 \u95E8\u8003\u8BD5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u65E5\u671F\u5BF9\u5E94\u56FE\u7247\u661F\u671F",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u6700\u8FD1\u8003\u8BD5\u4E0E\u8DE8\u5E74\u5929\u6570",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u7A0E\u6CD5\u8FDB\u5165\u5386\u53F2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u9ED8\u8BA4\u5173\u95ED\u4E3B\u52A8\u63D0\u9192",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u9ED8\u8BA4\u5173\u95ED\u7A97\u53E3\u7F6E\u9876",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u8003\u8BD5\u5F53\u5929\u4ECD\u4FDD\u7559\u4E14\u663E\u793A\u4ECA\u5929",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u8003\u8BD5\u6B21\u65E5\u81EA\u52A8\u6362\u4E0B\u4E00\u95E8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u5168\u90E8\u7ED3\u675F\u4E3A\u7A7A\u5217\u8868",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u95F0\u5E74\u65E5\u5386\u5DEE",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u540C\u65E5\u591A\u95E8\u8003\u8BD5\u4FDD\u7559",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u91CC\u7A0B\u7891\u63D0\u9192\u4E0E\u53BB\u91CD",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u8003\u524D 3 \u5929\u63D0\u9192",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u8003\u524D 1 \u5929\u63D0\u9192",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u8003\u524D 0 \u5929\u63D0\u9192",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u6BCF\u65E5\u6C47\u603B\u4E0E\u8DE8\u65E5\u91CD\u65B0\u68C0\u67E5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u8003\u8BD5\u65E5\u671F\u4FEE\u6539\u540E\u63D0\u9192\u72EC\u7ACB",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u9996\u6B21\u8FD0\u884C\u8F7D\u5165\u9ED8\u8BA4\u6570\u636E",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON \u5F80\u8FD4\u4FDD\u5B58\u504F\u597D\u548C\u8003\u8BD5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u5907\u4EFD\u751F\u6210\u4E0E\u635F\u574F\u6062\u590D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u4E3B\u914D\u7F6E\u4E0E\u5907\u4EFD\u5747\u635F\u574F\u65F6\u4FDD\u7559\u635F\u574F\u6587\u4EF6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u975E\u6CD5\u914D\u7F6E\u62D2\u7EDD\u4FDD\u5B58",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u91CD\u590D\u8003\u8BD5\u7F16\u53F7\u62D2\u7EDD",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u975E\u6CD5\u65E5\u671F\u7F16\u8F91\u72B6\u6001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u539F\u751F\u6D6E\u7A97\u6784\u5EFA\u4E0E\u6700\u8FD1\u8003\u8BD5\u754C\u9762\u6E32\u67D3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u65E7\u914D\u7F6E\u7F6E\u9876\u9009\u9879\u81EA\u52A8\u8FC1\u79FB",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u5168\u90E8\u8003\u8BD5\u6A21\u5F0F\u754C\u9762\u6E32\u67D3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u9009\u5B9A\u5386\u53F2\u8003\u8BD5\u6A21\u5F0F\u754C\u9762\u6E32\u67D3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u5F53\u5929\u53CA\u5168\u90E8\u7ED3\u675F\u754C\u9762\u6784\u5EFA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "\u7BA1\u7406\u7A97\u53E3\u539F\u751F\u63A7\u4EF6\u6E32\u67D3",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

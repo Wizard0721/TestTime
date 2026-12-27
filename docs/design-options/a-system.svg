@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="374" height="214" viewBox="0 0 374 214" role="img" aria-labelledby="title desc">
+<title id="title">A · 系统灰白</title>
+<desc id="desc">静态 SVG 方案。示例日期 2026-12-27，距商法考试 8 天。保持现有横向布局；不修改软件。</desc>
+<g font-family="Microsoft YaHei UI, sans-serif">
+<rect x="0.5" y="0.5" width="373" height="213" rx="16" fill="#FAFBFC" stroke="#DDE1E7" stroke-width="1"/>
+<text x="13" y="25" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="600" fill="#272C34" text-anchor="start">考试倒计时</text>
+<text x="298" y="24" font-family="Microsoft YaHei UI, sans-serif" font-size="10.5" font-weight="400" fill="#626A75" text-anchor="end">12.27 周日</text>
+<rect x="308" y="8" width="24" height="24" rx="6" fill="#EFF1F4" stroke="none" stroke-width="1"/>
+<rect x="336" y="8" width="24" height="24" rx="6" fill="#EFF1F4" stroke="none" stroke-width="1"/>
+<g fill="none" stroke="#626A75" stroke-width="1.2" stroke-linejoin="round"><polygon points="320.000,14.300 321.418,14.479 321.391,15.720 322.976,16.625 324.031,15.969 324.906,17.098 324.010,17.957 324.491,19.717 325.700,20.000 325.521,21.418 324.280,21.391 323.375,22.976 324.031,24.031 322.902,24.906 322.043,24.010 320.283,24.491 320.000,25.700 318.582,25.521 318.609,24.280 317.024,23.375 315.969,24.031 315.094,22.902 315.990,22.043 315.509,20.283 314.300,20.000 314.479,18.582 315.720,18.609 316.625,17.024 315.969,15.969 317.098,15.094 317.957,15.990 319.717,15.509"/><circle cx="320" cy="20" r="1.85"/></g>
+<path d="M343.5 20.5h9" stroke="#626A75" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="12" y="42" width="160" height="160" rx="12" fill="#F0F2F5" stroke="none" stroke-width="1"/>
+<text x="92" y="77" font-family="Microsoft YaHei UI, sans-serif" font-size="20" font-weight="600" fill="#272C34" text-anchor="middle">商法</text>
+<text x="88" y="142" font-family="Segoe UI, sans-serif" font-size="56" font-weight="300" fill="#272C34" text-anchor="middle">8</text>
+<text x="111" y="139" font-family="Microsoft YaHei UI, sans-serif" font-size="10.5" font-weight="400" fill="#626A75" text-anchor="start">天</text>
+<text x="92" y="174" font-family="Microsoft YaHei UI, sans-serif" font-size="10.5" font-weight="400" fill="#626A75" text-anchor="middle">01.04  周一</text>
+<text x="92" y="189" font-family="Microsoft YaHei UI, sans-serif" font-size="10" font-weight="400" fill="#626A75" text-anchor="middle">第 5–7 节</text>
+<text x="187" y="52" font-family="Microsoft YaHei UI, sans-serif" font-size="10.5" font-weight="400" fill="#626A75" text-anchor="start">后续</text>
+<text x="360" y="52" font-family="Microsoft YaHei UI, sans-serif" font-size="10.5" font-weight="400" fill="#626A75" text-anchor="end">8 门</text>
+<text x="187" y="71" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">营销原理</text>
+<text x="360" y="71" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">10 天</text>
+<text x="187" y="89" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">马原</text>
+<text x="360" y="89" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">11 天</text>
+<text x="187" y="107" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">概率统计</text>
+<text x="360" y="107" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">12 天</text>
+<text x="187" y="125" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">组织行为</text>
+<text x="360" y="125" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">13 天</text>
+<text x="187" y="143" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">社会学</text>
+<text x="360" y="143" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">15 天</text>
+<text x="187" y="161" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">Python 基础</text>
+<text x="360" y="161" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">16 天</text>
+<text x="187" y="179" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">财务管理</text>
+<text x="360" y="179" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">17 天</text>
+<text x="187" y="197" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#272C34" text-anchor="start">中级财会</text>
+<text x="360" y="197" font-family="Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="400" fill="#626A75" text-anchor="end">19 天</text>
+</g>
+</svg>
